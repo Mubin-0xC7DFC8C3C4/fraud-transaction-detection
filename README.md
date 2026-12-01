@@ -31,19 +31,20 @@ A multi-module fraud detection and risk scoring system built on the PaySim datas
     streamlit run dashboard/app.py
 
 ## Virtual Environment Setup & Library Installation
-Run the following command in a Git Bash terminal and install different Python environment & package:  
-        ```bash
-        python -m venv venv
-        ```
 
-# Activate in Git Bash:
-    
-        ```bash
-        source venv/Scripts/activate
-        ```
+Run the following commands in a **Git Bash** terminal:
 
-# Install all libraries:
-    
-        ```bash
-        pip install -r requirements.txt
-        ```
+1. Create the virtual environment:
+```bash
+python -m venv venv
+```
+
+2. Activate in Git Bash:
+```bash
+source venv/Scripts/activate
+```
+
+3. Install all libraries:
+```bash
+pip install -r requirements.txt
+```
