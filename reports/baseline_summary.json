@@ -1,0 +1,12 @@
+{
+    "model": "SGDClassifier",
+    "loss": "log_loss",
+    "class_weight": "balanced",
+    "validation_precision": 0.07503267973856209,
+    "validation_recall": 0.9728813559322034,
+    "validation_f1": 0.13932038834951457,
+    "validation_pr_auc": 0.688308603219988,
+    "best_f1_threshold": 0.9389136976798794,
+    "balanced_candidate_threshold": 0.87149,
+    "high_recall_candidate_threshold": 0.586479
+}
