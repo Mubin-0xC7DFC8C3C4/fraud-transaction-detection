@@ -1,0 +1,33 @@
+{
+  "engine_name": "PaySim Fraud Detection Engine",
+  "version": "1.0",
+  "primary_model": "LightGBM Final Candidate",
+  "model_artifact": "models\\lightgbm_final_candidate.joblib",
+  "threshold": 9.369392063372729,
+  "threshold_rule": "raw_score >= threshold",
+  "best_iteration": 1146,
+  "number_of_features": 19,
+  "feature_order": [
+    "amount",
+    "oldbalanceOrg",
+    "oldbalanceDest",
+    "amount_log",
+    "oldbalanceOrg_log",
+    "amount_to_sender_balance_ratio_log",
+    "day_index",
+    "receiver_previous_txn_count",
+    "receiver_previous_txn_count_log",
+    "destination_zero_balance",
+    "sender_zero_balance",
+    "type_CASH_OUT",
+    "type_DEBIT",
+    "type_PAYMENT",
+    "type_TRANSFER",
+    "hour_sin",
+    "hour_cos",
+    "day_sin",
+    "day_cos"
+  ],
+  "score_type": "LightGBM raw score; not a calibrated probability",
+  "evaluation_dataset": "chronological test split"
+}
