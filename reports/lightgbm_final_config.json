@@ -1,0 +1,14 @@
+{
+    "model_name": "LightGBM",
+    "scale_pos_weight": 100,
+    "n_estimators": 1200,
+    "best_iteration": 1146,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "threshold": 9.369392063372729,
+    "threshold_score_type": "raw_score",
+    "validation_pr_auc": 0.8982631294387438,
+    "validation_precision": 0.869037,
+    "validation_recall": 0.849153,
+    "validation_f1": 0.85898
+}

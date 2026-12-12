@@ -1,0 +1,23 @@
+{
+    "model": "LightGBM",
+    "threshold": 9.369392063372729,
+    "threshold_type": "raw_score",
+    "precision": 0.9316546762589928,
+    "recall": 0.8274760383386581,
+    "f1_score": 0.8764805414551607,
+    "pr_auc": 0.9312932149557887,
+    "confusion_matrix": [
+        [
+            88138,
+            76
+        ],
+        [
+            216,
+            1036
+        ]
+    ],
+    "test_samples": 89466,
+    "test_fraud": 1252,
+    "test_non_fraud": 88214,
+    "evaluated_at_utc": "2026-12-12T15:09:28.085868+00:00"
+}
