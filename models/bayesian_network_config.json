@@ -1,0 +1,75 @@
+{
+  "model": "categorical naive Bayes",
+  "target": "isFraud",
+  "classes": [
+    0,
+    1
+  ],
+  "alpha": 1,
+  "prior": [
+    0.9990493272864279,
+    0.0009506727135721108
+  ],
+  "levels": {
+    "type": [
+      "CASH_IN",
+      "CASH_OUT",
+      "DEBIT",
+      "PAYMENT",
+      "TRANSFER",
+      "OTHER"
+    ],
+    "amount": [
+      "low",
+      "middle",
+      "high"
+    ],
+    "oldbalanceOrg": [
+      "zero",
+      "lower",
+      "upper"
+    ],
+    "oldbalanceDest": [
+      "zero",
+      "lower",
+      "upper"
+    ]
+  },
+  "cuts": {
+    "amount": [
+      75131.44,
+      366064.526
+    ],
+    "oldbalanceOrg": [
+      0.0,
+      51409.0
+    ],
+    "oldbalanceDest": [
+      0.0,
+      736572.87
+    ]
+  },
+  "upper_inclusive": true,
+  "unknown_type": "OTHER",
+  "steps": {
+    "train": [
+      1,
+      520
+    ],
+    "validation": [
+      521,
+      631
+    ],
+    "test": [
+      632,
+      743
+    ]
+  },
+  "threshold": 0.10942199351121525,
+  "rule": "score >= threshold",
+  "selection": "maximum validation F1, then highest threshold",
+  "training_counts": [
+    6076226,
+    5781
+  ]
+}
