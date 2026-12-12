@@ -1,0 +1,100 @@
+{
+  "full_dataset_statistics": {
+    "nodes_unique_accounts": 9073900,
+    "edges_transactions": 6362620,
+    "unique_senders": 6353307,
+    "unique_receivers": 2722362,
+    "self_loops": 0,
+    "average_total_degree": 1.4024,
+    "weakly_connected_components": 2711280,
+    "largest_component_accounts": 121,
+    "largest_component_share_pct": 0.0013,
+    "components_size_2": 2255093,
+    "components_size_3_to_10": 310914,
+    "components_larger_than_10": 145273
+  },
+  "degree_summary": {
+    "in_degree (transactions received)": {
+      "mean": 0.7012001454721785,
+      "median": 0.0,
+      "p90": 1.0,
+      "p95": 2.0,
+      "p99": 14.0,
+      "max": 113.0,
+      "pct_degree_0": 69.99788404104079,
+      "pct_degree_1": 24.93640000440825,
+      "accounts": 9073900.0
+    },
+    "out_degree (transactions sent)": {
+      "mean": 0.7012001454721785,
+      "median": 1.0,
+      "p90": 1.0,
+      "p95": 1.0,
+      "p99": 1.0,
+      "max": 3.0,
+      "pct_degree_0": 29.98262048292355,
+      "pct_degree_1": 69.91490979622874,
+      "accounts": 9073900.0
+    },
+    "total_degree": {
+      "mean": 1.402400290944357,
+      "median": 1.0,
+      "p90": 1.0,
+      "p95": 2.0,
+      "p99": 14.0,
+      "max": 113.0,
+      "pct_degree_0": 0.0,
+      "pct_degree_1": 94.82827670571639,
+      "accounts": 9073900.0
+    },
+    "unique_senders (in-neighbours)": {
+      "mean": 0.7012001454721785,
+      "median": 0.0,
+      "p90": 1.0,
+      "p95": 2.0,
+      "p99": 14.0,
+      "max": 113.0,
+      "pct_degree_0": 69.99788404104079,
+      "pct_degree_1": 24.93640000440825,
+      "accounts": 9073900.0
+    },
+    "unique_receivers (out-neighbours)": {
+      "mean": 0.7012001454721785,
+      "median": 1.0,
+      "p90": 1.0,
+      "p95": 1.0,
+      "p99": 1.0,
+      "max": 3.0,
+      "pct_degree_0": 29.98262048292355,
+      "pct_degree_1": 69.91490979622874,
+      "accounts": 9073900.0
+    }
+  },
+  "fraud_network": {
+    "fraud_transactions": 8213,
+    "unique_fraud_senders": 8213,
+    "unique_fraud_receivers": 8169,
+    "accounts_in_both_roles": 0,
+    "total_fraud_involved_accounts": 16382,
+    "fraud_total_amount": 12056415427.84,
+    "fraud_median_amount": 441423.44,
+    "median_total_degree_fraud_involved": 1.0,
+    "median_total_degree_others": 1.0,
+    "fraud_involved_among_top_1000_degree": 35
+  },
+  "visualization_note": "Figures graph_transaction_network.png and graph_fraud_network.png are SAMPLED subgraphs for readability only; all statistics are computed on the full dataset. Degree distribution figure uses the full dataset.",
+  "account_activity_csv_note": "graph_account_activity.csv contains the top 10,000 accounts by total degree; statistics were computed over all accounts.",
+  "existing_lightgbm_context_only": {
+    "precision_pct": 93.17,
+    "recall_pct": 82.75,
+    "f1_pct": 87.65,
+    "pr_auc_pct": 93.13,
+    "note": "Context only. This exploratory graph analysis does not claim to improve model performance. No GNN was built."
+  },
+  "leakage_rules": [
+    "Do not use newbalanceOrig, newbalanceDest or isFlaggedFraud as predictive features.",
+    "Do not build features from the current transaction's fraud label or future information.",
+    "Use chronological splitting for any future predictive evaluation, never random splitting.",
+    "Correlation does not prove causation; high degree does not mean fraud."
+  ]
+}
